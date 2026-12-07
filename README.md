@@ -1,5 +1,7 @@
 # 小助 · 懒人包
 
+> **维护状态：已归档。** 后续通用聊天模板开发集中在 [chatbot-starter](https://github.com/rchau8502/chatbot-starter)。本仓库保留完整历史、Release、启动向导及记忆/提醒等独有实现，供现有用户参考；这些功能尚未全部迁入模板，chatbot-starter 不是无差别替换。以下为归档时的使用说明，不代表持续维护承诺。
+
 [![CI](https://github.com/rchau8502/lazy-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/rchau8502/lazy-assistant/actions/workflows/ci.yml)
 
 一个下载就能用的个人 AI 助理：聊天、记事、写东西、做决定、到点提醒。
